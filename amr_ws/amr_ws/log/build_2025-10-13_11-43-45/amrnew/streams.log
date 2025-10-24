@@ -1,0 +1,67 @@
+[0.634s] Invoking command in '/home/geetha/amr_ws/src/amrnew': PYTHONPATH=/home/geetha/amr_ws/build/amrnew/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amrnew build --build-base /home/geetha/amr_ws/build/amrnew/build install --record /home/geetha/amr_ws/build/amrnew/install.log --single-version-externally-managed install_data
+[0.814s] running egg_info
+[0.814s] creating ../../build/amrnew/amrnew.egg-info
+[0.814s] writing ../../build/amrnew/amrnew.egg-info/PKG-INFO
+[0.814s] writing dependency_links to ../../build/amrnew/amrnew.egg-info/dependency_links.txt
+[0.814s] writing entry points to ../../build/amrnew/amrnew.egg-info/entry_points.txt
+[0.814s] writing requirements to ../../build/amrnew/amrnew.egg-info/requires.txt
+[0.815s] writing top-level names to ../../build/amrnew/amrnew.egg-info/top_level.txt
+[0.815s] writing manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+[0.816s] reading manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+[0.816s] writing manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+[0.816s] running build
+[0.816s] running build_py
+[0.817s] creating /home/geetha/amr_ws/build/amrnew/build
+[0.817s] creating /home/geetha/amr_ws/build/amrnew/build/lib
+[0.817s] creating /home/geetha/amr_ws/build/amrnew/build/lib/src
+[0.817s] copying src/__init__.py -> /home/geetha/amr_ws/build/amrnew/build/lib/src
+[0.817s] copying src/odom_tf_publisher.py -> /home/geetha/amr_ws/build/amrnew/build/lib/src
+[0.820s] running install
+[0.820s] running install_lib
+[0.820s] creating /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+[0.820s] copying /home/geetha/amr_ws/build/amrnew/build/lib/src/__init__.py -> /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+[0.820s] copying /home/geetha/amr_ws/build/amrnew/build/lib/src/odom_tf_publisher.py -> /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+[0.821s] byte-compiling /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src/__init__.py to __init__.cpython-310.pyc
+[0.821s] byte-compiling /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src/odom_tf_publisher.py to odom_tf_publisher.cpython-310.pyc
+[0.821s] running install_data
+[0.821s] creating /home/geetha/amr_ws/install/amrnew/share/ament_index
+[0.821s] creating /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index
+[0.821s] creating /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index/packages
+[0.821s] copying resource/amrnew -> /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index/packages
+[0.821s] copying package.xml -> /home/geetha/amr_ws/install/amrnew/share/amrnew
+[0.821s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+[0.822s] copying launch/gazebo_launch.py -> /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+[0.822s] copying launch/launch.py -> /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+[0.823s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/urdf
+[0.823s] copying urdf/amrnew.xacro -> /home/geetha/amr_ws/install/amrnew/share/amrnew/urdf
+[0.823s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/rviz
+[0.823s] copying rviz/default.rviz -> /home/geetha/amr_ws/install/amrnew/share/amrnew/rviz
+[0.823s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/worlds
+[0.823s] copying worlds/world.sdf -> /home/geetha/amr_ws/install/amrnew/share/amrnew/worlds
+[0.823s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes
+[0.824s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.824s] copying meshes/collision/wheel4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.824s] copying meshes/collision/mot3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.824s] copying meshes/collision/wheel1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.825s] copying meshes/collision/wheel2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.825s] copying meshes/collision/mot2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.826s] copying meshes/collision/mot1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.826s] copying meshes/collision/body.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.826s] copying meshes/collision/mot4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.826s] copying meshes/collision/wheel3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+[0.827s] creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.827s] copying meshes/visual/wheel4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.828s] copying meshes/visual/mot3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.828s] copying meshes/visual/wheel1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.828s] copying meshes/visual/wheel2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.829s] copying meshes/visual/mot2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.829s] copying meshes/visual/mot1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.830s] copying meshes/visual/body.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.830s] copying meshes/visual/mot4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.830s] copying meshes/visual/wheel3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+[0.831s] running install_egg_info
+[0.832s] Copying ../../build/amrnew/amrnew.egg-info to /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/amrnew-0.1.0-py3.10.egg-info
+[0.833s] running install_scripts
+[0.848s] Installing odom_tf_publisher script to /home/geetha/amr_ws/install/amrnew/lib/amrnew
+[0.849s] writing list of installed files to '/home/geetha/amr_ws/build/amrnew/install.log'
+[0.872s] Invoked command in '/home/geetha/amr_ws/src/amrnew' returned '0': PYTHONPATH=/home/geetha/amr_ws/build/amrnew/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amrnew build --build-base /home/geetha/amr_ws/build/amrnew/build install --record /home/geetha/amr_ws/build/amrnew/install.log --single-version-externally-managed install_data

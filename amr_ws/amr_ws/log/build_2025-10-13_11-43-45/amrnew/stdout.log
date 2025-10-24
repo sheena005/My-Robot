@@ -1,0 +1,65 @@
+running egg_info
+creating ../../build/amrnew/amrnew.egg-info
+writing ../../build/amrnew/amrnew.egg-info/PKG-INFO
+writing dependency_links to ../../build/amrnew/amrnew.egg-info/dependency_links.txt
+writing entry points to ../../build/amrnew/amrnew.egg-info/entry_points.txt
+writing requirements to ../../build/amrnew/amrnew.egg-info/requires.txt
+writing top-level names to ../../build/amrnew/amrnew.egg-info/top_level.txt
+writing manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+reading manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+writing manifest file '../../build/amrnew/amrnew.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/geetha/amr_ws/build/amrnew/build
+creating /home/geetha/amr_ws/build/amrnew/build/lib
+creating /home/geetha/amr_ws/build/amrnew/build/lib/src
+copying src/__init__.py -> /home/geetha/amr_ws/build/amrnew/build/lib/src
+copying src/odom_tf_publisher.py -> /home/geetha/amr_ws/build/amrnew/build/lib/src
+running install
+running install_lib
+creating /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+copying /home/geetha/amr_ws/build/amrnew/build/lib/src/__init__.py -> /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+copying /home/geetha/amr_ws/build/amrnew/build/lib/src/odom_tf_publisher.py -> /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src
+byte-compiling /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/src/odom_tf_publisher.py to odom_tf_publisher.cpython-310.pyc
+running install_data
+creating /home/geetha/amr_ws/install/amrnew/share/ament_index
+creating /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index
+creating /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index/packages
+copying resource/amrnew -> /home/geetha/amr_ws/install/amrnew/share/ament_index/resource_index/packages
+copying package.xml -> /home/geetha/amr_ws/install/amrnew/share/amrnew
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+copying launch/gazebo_launch.py -> /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+copying launch/launch.py -> /home/geetha/amr_ws/install/amrnew/share/amrnew/launch
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/urdf
+copying urdf/amrnew.xacro -> /home/geetha/amr_ws/install/amrnew/share/amrnew/urdf
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/rviz
+copying rviz/default.rviz -> /home/geetha/amr_ws/install/amrnew/share/amrnew/rviz
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/worlds
+copying worlds/world.sdf -> /home/geetha/amr_ws/install/amrnew/share/amrnew/worlds
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/wheel4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/mot3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/wheel1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/wheel2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/mot2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/mot1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/body.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/mot4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+copying meshes/collision/wheel3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/collision
+creating /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/wheel4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/mot3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/wheel1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/wheel2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/mot2.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/mot1.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/body.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/mot4.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+copying meshes/visual/wheel3.STL -> /home/geetha/amr_ws/install/amrnew/share/amrnew/meshes/visual
+running install_egg_info
+Copying ../../build/amrnew/amrnew.egg-info to /home/geetha/amr_ws/install/amrnew/lib/python3.10/site-packages/amrnew-0.1.0-py3.10.egg-info
+running install_scripts
+Installing odom_tf_publisher script to /home/geetha/amr_ws/install/amrnew/lib/amrnew
+writing list of installed files to '/home/geetha/amr_ws/build/amrnew/install.log'

@@ -1,0 +1,384 @@
+<robot name="amrnew">
+
+  <link name="body">
+    <inertial>
+      <origin xyz="0.0491299447453918 -0.0472206324616382 -0.000618622497571717" rpy="0 0 0" />
+      <mass value="1.15831878778198" />
+      <inertia ixx="0.00238850162505044" ixy="-2.20981123653967E-19" ixz="-8.92414198729314E-05" iyy="0.00676534262244936" iyz="-1.87915864861747E-19" izz="0.00486678038434131" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/body.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/body.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="mot1">
+    <inertial>
+      <origin xyz="0.0044053 0.01 0.00015555" rpy="0 0 0" />
+      <mass value="0.02045" />
+      <inertia ixx="1.0388E-06" ixy="-9.1938E-22" ixz="-2.4158E-08" iyy="8.5617E-06" iyz="-7.4189E-23" izz="8.8023E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/mot1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.53725 0.34902 0.33725 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/mot1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="m1" type="fixed">
+    <origin xyz="0.106510484809091 -0.0454733900642397 -0.0671921050686412" rpy="-1.5707963267949 0 3.10564528165688" />
+    <parent link="body" />
+    <child link="mot1" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="wheel1">
+    <inertial>
+      <origin xyz="-2.0187E-05 -0.018247 -1.6824E-05" rpy="0 0 0" />
+      <mass value="0.056473" />
+      <inertia ixx="3.354E-05" ixy="-9.3707E-09" ixz="1.5737E-08" iyy="6.3108E-05" iyz="-7.7711E-09" izz="3.358E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/wheel1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/wheel1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="w1" type="continuous">
+    <origin xyz="0.012 0.01 0.0095363" rpy="-1.5708 0 0.88409" />
+    <parent link="mot1" />
+    <child link="wheel1" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="mot2">
+    <inertial>
+      <origin xyz="0.0044053 0.01 0.00015555" rpy="0 0 0" />
+      <mass value="0.02045" />
+      <inertia ixx="1.0388E-06" ixy="-9.9974E-22" ixz="-2.4158E-08" iyy="8.5617E-06" iyz="-1.5895E-22" izz="8.8023E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/mot2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.53725 0.34902 0.33725 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/mot2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="m2" type="fixed">
+    <origin xyz="0.10967 0.04247 -0.087192" rpy="1.5708 0 3.1056" />
+    <parent link="body" />
+    <child link="mot2" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="wheel2">
+    <inertial>
+      <origin xyz="-2.01884341752591E-05 -0.0182473504826013 -1.68199725116835E-05" rpy="0 0 0" />
+      <mass value="0.0564729308284334" />
+      <inertia ixx="3.35403240130639E-05" ixy="-9.44396058104335E-09" ixz="1.57139767003092E-08" iyy="6.31083660017427E-05" iyz="-7.8052586130426E-09" izz="3.35800477106692E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/wheel2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/wheel2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="w2" type="continuous">
+    <origin xyz="0.012 0.01 0.00953632289092767" rpy="-1.5707963267949 0 2.11099434093868" />
+    <parent link="mot2" />
+    <child link="wheel2" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <link name="mot3">
+    <inertial>
+      <origin xyz="0.0044053 0.01 0.00015555" rpy="0 0 0" />
+      <mass value="0.02045" />
+      <inertia ixx="1.0388E-06" ixy="-1.6266E-22" ixz="-2.4158E-08" iyy="8.5617E-06" iyz="1.4812E-22" izz="8.8023E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/mot3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.53725 0.34902 0.33725 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/mot3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="m3" type="fixed">
+    <origin xyz="-0.011413 -0.041233 -0.087192" rpy="1.5708 0 -0.035947" />
+    <parent link="body" />
+    <child link="mot3" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="wheel3">
+    <inertial>
+      <origin xyz="-2.01875975292462E-05 -0.018247350495373 -1.68220420708742E-05" rpy="0 0 0" />
+      <mass value="0.056472941902376" />
+      <inertia ixx="3.35403265524371E-05" ixy="-9.44422129938673E-09" ixz="1.57132374780892E-08" iyy="6.31083685577211E-05" iyz="-7.80555324828418E-09" izz="3.35800472956929E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/wheel3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/wheel3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="w3" type="continuous">
+    <origin xyz="0.012 0.01 0.00953632289092762" rpy="-1.5707963267949 0 -2.71330928120508" />
+    <parent link="mot3" />
+    <child link="wheel3" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="mot4">
+    <inertial>
+      <origin xyz="0.0044053 0.01 0.00015555" rpy="0 0 0" />
+      <mass value="0.02045" />
+      <inertia ixx="1.0388E-06" ixy="-3.3783E-22" ixz="-2.4158E-08" iyy="8.5617E-06" iyz="-8.5663E-23" izz="8.8023E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/mot4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.53725 0.34902 0.33725 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/mot4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="m4" type="fixed">
+    <origin xyz="-0.00825059531830766 0.0467106350593831 -0.0671921050686412" rpy="-1.5707963267949 0 -0.0359473719329107" />
+    <parent link="body" />
+    <child link="mot4" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="wheel4">
+    <inertial>
+      <origin xyz="-2.01563181284579E-05 -0.0182473560250608 -1.68088445429981E-05" rpy="0 0 0" />
+      <mass value="0.0564730184572795" />
+      <inertia ixx="3.35403969966899E-05" ixy="-9.36222465000138E-09" ixz="1.57625954879521E-08" iyy="6.31078042913052E-05" iyz="-7.76728453324326E-09" izz="3.35795186302897E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/visual/wheel4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amrnew/meshes/collision/wheel4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="w4" type="continuous">
+    <origin xyz="0.012 0.01 0.00953632289092726" rpy="-1.5707963267949 0 2.86983328179785" />
+    <parent link="mot4" />
+    <child link="wheel4" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  
+  <link name="lidar_link">
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <cylinder radius="0.03" length="0.05"/>
+    </geometry>
+    <material name="">
+      <color rgba="0 1 0 1"/>
+    </material>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0.15" rpy="0 0 0"/>
+    <geometry>
+      <cylinder radius="0.03" length="0.05"/>
+    </geometry>
+  </collision>
+  </link>
+
+<joint name="lidar_joint" type="fixed">
+  <parent link="body"/>
+  <child link="lidar_link"/>
+  <origin xyz="0 0 0" rpy="0 0 0"/> <!-- position above robot center -->
+</joint>
+
+ <gazebo>
+  <plugin
+      filename="ignition-gazebo-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+ </gazebo>
+ 
+ <gazebo reference="lidar_link">
+    <sensor name="lidar_sensor" type="gpu_lidar">
+        <pose relative_to='lidar_link'>0 0 0.0 0 0 0</pose>
+        <topic>lidar</topic>
+  <update_rate>8</update_rate>
+  <ray>
+    <scan>
+      <horizontal>
+        <samples>720</samples>
+        <resolution>1</resolution>
+        <min_angle>-3.14159</min_angle>
+        <max_angle>3.14159</max_angle>
+      </horizontal>
+      <vertical>
+        <samples>1</samples>
+        <resolution>0.01</resolution>
+        <min_angle>0</min_angle>
+        <max_angle>0</max_angle>
+      </vertical>
+    </scan>
+    <range>
+      <min>0.1</min>
+      <max>8.0</max>
+      <resolution>0.02</resolution>
+    </range>
+    <noise>
+      <type>gaussian</type>
+      <mean>0.0</mean>
+      <stddev>0.002</stddev>
+    </noise>
+  </ray>
+  <always_on>1</always_on>
+  <visualize>true</visualize>
+</sensor>
+
+  <!-- Wheel Friction -->
+  <gazebo reference="w1">
+    <mu1>1500</mu1>
+    <mu2>1500</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+  <gazebo reference="w2">
+    <mu1>1500</mu1>
+    <mu2>1500</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+  <gazebo reference="w3">
+    <mu1>1500</mu1>
+    <mu2>1500</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+  <gazebo reference="w4">
+    <mu1>1500</mu1>
+    <mu2>1500</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+</gazebo>
+
+    <!-- Gazebo plugin for diff drive -->
+  <gazebo>
+    <plugin
+        filename="gz-sim-diff-drive-system"
+        name="gz::sim::systems::DiffDrive">
+        <left_joint>w1</left_joint>
+        <left_joint>w3</left_joint>
+        <right_joint>w2</right_joint>
+         <right_joint>w4</right_joint>
+        <wheel_separation>0.147</wheel_separation>
+        <wheel_radius>0.07</wheel_radius>
+        <odom_publish_frequency>30</odom_publish_frequency>
+        <topic>/cmd_vel</topic>  
+        <tf_topic>/tf</tf_topic>        
+        <frame_id>odom</frame_id>     
+        <odom_topic>odom</odom_topic>             
+        <child_frame_id>body</child_frame_id>   
+	<!-- Limits --> 
+	<max_linear_acceleration>1</max_linear_acceleration> 
+	<min_linear_acceleration>-1</min_linear_acceleration> 
+	<max_angular_acceleration>10</max_angular_acceleration> 
+	<min_angular_acceleration>-10</min_angular_acceleration> 
+	<max_linear_velocity>0.5</max_linear_velocity> 
+	<min_linear_velocity>-0.5</min_linear_velocity> 
+	<max_angular_velocity>10</max_angular_velocity> <min_angular_velocity>-10</min_angular_velocity>
+    </plugin>
+  </gazebo>
+
+</robot>
